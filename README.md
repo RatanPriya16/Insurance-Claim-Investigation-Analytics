@@ -12,3 +12,4 @@ The dataset contains 450k+ structured historical investigation records connectin
 - Records: 476,359 
 - Features: Date of Allocation, Insurance Company Name, Claim Type, Patient Name, Hospital Name, Hospital City, Claim Status, and Remarks.
 
+- .
